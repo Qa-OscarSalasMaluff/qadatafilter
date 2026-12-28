@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos generados
+output/*
+!output/.gitkeep
+
+# Archivos temporales
+*.tmp
+*.log
+npm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuraciones locales del editor
+.vscode/
+.idea/
