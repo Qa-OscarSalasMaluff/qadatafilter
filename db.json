@@ -1,0 +1,33 @@
+
+{
+  "clientes": [
+    {
+      "nombre": "Juan",
+      "apellido": "Perez",
+      "dni": 30111222,
+      "sueldo": 1500,
+      "scoring": 1
+    },
+    {
+      "nombre": "Maria",
+      "apellido": "Gomez",
+      "dni": 28999111,
+      "sueldo": 2000,
+      "scoring": 1
+    },
+    {
+      "nombre": "Pedro",
+      "apellido": "Lopez",
+      "dni": 32123456,
+      "sueldo": 1500,
+      "scoring": 2
+    },
+    {
+      "nombre": "Lucia",
+      "apellido": "Fernandez",
+      "dni": 27111222,
+      "sueldo": 2000,
+      "scoring": 2
+    }
+  ]
+}

@@ -20,7 +20,6 @@ async function exportCSV(data, filePath) {
     await csvWriter.writeRecords(data);
 
     console.log(`Archivo generado: ${filePath}`);
-
 }
 
 module.exports = exportCSV;

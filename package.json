@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+
+    "start": "node index.js",
+    "mock": "json-server db.json --port 3000"
+
   },
   "keywords": [],
   "author": "",
@@ -15,5 +18,8 @@
     "csv-parser": "^3.2.1",
     "csv-writer": "^1.6.0",
     "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.15"
   }
 }

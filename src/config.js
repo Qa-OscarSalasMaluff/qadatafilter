@@ -1,8 +1,7 @@
 module.exports = {
 
-    // Configuracion de la API
     api: {
-        baseUrl: "https://api.ejemplo.com",
+        baseUrl: "http://localhost:3000",
         endpoint: "/clientes",
         method: "GET",
 
@@ -13,14 +12,23 @@ module.exports = {
         searchParameter: "dni"
     },
 
-    // Configuracion del filtro
     filter: {
-        field: "sueldo",
-        operator: ">=",
-        value: 500000
+        logic: "AND",
+
+        conditions: [
+            {
+                field: "sueldo",
+                operator: ">=",
+                value: 1500
+            },
+            {
+                field: "scoring",
+                operator: "===",
+                value: 1
+            }
+        ]
     },
 
-    // Archivos
     files: {
         input: "./input/clientes.csv",
         output: "./output/resultados.csv"

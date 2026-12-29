@@ -1,3 +1,4 @@
+
 const axios = require("axios");
 const config = require("./config");
 
@@ -11,22 +12,30 @@ async function getClient(dni) {
             method: config.api.method,
             url: url,
             headers: config.api.headers,
-
             params: {
                 [config.api.searchParameter]: dni
             }
         });
 
-        return response.data;
+        console.log("URL consultada:", response.config.url);
+        console.log("Parametros:", response.config.params);
+        console.log("Respuesta API:", response.data);
+
+        const client = Array.isArray(response.data)
+            ? response.data[0]
+            : response.data;
+
+        return client || null;
 
     } catch (error) {
 
-        console.error(`Error consultando DNI ${dni}:`, error.message);
+        console.error(
+            `Error consultando DNI ${dni}:`,
+            error.response?.data || error.message
+        );
 
         return null;
-
     }
-
 }
 
 module.exports = getClient;
