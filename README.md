@@ -33,7 +33,7 @@ El proceso utiliza un identificador (DNI) para consultar cada registro en una AP
 | JSON Server | Simulación de una API REST |
 | XLSX | Dependencia para procesamiento de archivos Excel |
 
-## 📁 Estructura del proyecto
+##  Estructura del proyecto
 
 ```text
 qadatafilter/
@@ -67,7 +67,7 @@ qadatafilter/
 | `exporter.js` | Genera el archivo CSV con los resultados. |
 | `db.json` | Contiene datos de prueba para simular la API mediante JSON Server. |
 
-## 🚀 Instalación
+##  Instalación
 
 ### Requisitos previos
 
@@ -128,7 +128,7 @@ El sistema realizará automáticamente las siguientes operaciones:
 5. Seleccionar los registros que cumplen los criterios.
 6. Exportar los resultados a un archivo CSV.
 
-## 🔧 Configuración
+##  Configuración
 
 Toda la configuración del proceso se encuentra centralizada en:
 
@@ -252,7 +252,7 @@ El archivo generado será:
 output/resultados.csv
 ```
 
-## 🧪 Aplicación en QA Automation
+## Aplicación en QA Automation
 
 QaDataFilter está pensado como una herramienta auxiliar para la preparación y gestión de datos de prueba.
 
